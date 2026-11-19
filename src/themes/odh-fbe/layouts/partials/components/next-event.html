@@ -6,7 +6,7 @@
 {{/*
   The next active event (upcoming or happening today), picked in the browser from data/events.yml
   so that it stays correct between two builds. Renders nothing visible when no event is active.
-  Takes a dict with `variant`: card (hero box) or teaser (compact text).
+  Takes a dict with `variant`: card (hero box), teaser (compact text) or band (one coloured, linked strip: small screens and menu).
 */}}
 {{ $labels := site.Data.events.labels }}
 {{ $types := site.Data.events.types }}
@@ -33,6 +33,12 @@
         <div class="odh-featured-event__where"><span>{{ .location }}</span><span>{{ .time }}</span></div>
         {{ partial "components/buttons.html" . }}
       </div>
+      {{ else if eq $variant "band" }}
+      <a class="odh-event-band odh-type-{{ .accent | default .type }}" {{ with index .buttons 0 }}href="{{ .btn_link }}" {{ if .target_blank }}target="_blank" rel="noopener"{{ end }}{{ end }}>
+        <span class="odh-eyebrow" data-event-status data-label-live="{{ $labels.live }}" data-label-upcoming="{{ $labels.next }}"></span>
+        <strong>{{ .title }}</strong>
+        <span>{{ .location }}{{ with .time }} &middot; {{ . }}{{ end }}</span>
+      </a>
       {{ else }}
       <div class="odh-hub__event-body">
         <p>

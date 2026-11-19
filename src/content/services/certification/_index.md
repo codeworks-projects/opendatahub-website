@@ -9,7 +9,7 @@ footer_divider: true
 sections:
   - partial: hero.html
     eyebrow: Services · Certification
-    title: "Open Data Hub API Certified<br>Technology Provider"
+    title: "Open Data Hub API Certified <br>Technology Provider"
     subtitle: "Your clients need a simple way to get their data into the Open Data Hub through the software they already use. This certification is for IT companies whose software solutions integrate with the Open Data Hub. It provides official recognition that your software solution allows your clients (Data Providers) to seamlessly share their data with the Open Data Hub."
     tags: [Core contributor, Technology provider]
 
@@ -87,7 +87,7 @@ sections:
     spacing: flush
     header:
       eyebrow: Certified Technology Providers
-      title: "The companies certified to<br>integrate with Open Data Hub."
+      title: "The companies certified to <br>integrate with Open Data Hub."
       link:
         btn_label: All providers
         btn_link: /community/#certified-technology-providers

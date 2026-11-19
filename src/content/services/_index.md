@@ -8,7 +8,7 @@ footer_divider: true
 sections:
   - partial: hero.html
     eyebrow: Services
-    title: "Grow your<br>business with data."
+    title: "Grow your <br>business with data."
     subtitle: "Discover the benefits of Open Data Hub services — a reliable and developer-friendly solution for accessing, sharing and visualising real data. Our data platform supports businesses, public institutions and developers with structured, well-documented and ready-to-use data services that simplify integration, improve visibility and accelerate the development of data-driven digital solutions."
 
   - partial: media-text.html
@@ -77,7 +77,7 @@ sections:
 
   - partial: cta.html
     theme: dark
-    title: "Not sure which service fits your project?<br>Let's talk."
+    title: "Not sure which service fits your project? <br>Let's talk."
     buttons:
       - btn_label: Contact us
         btn_link: /contact

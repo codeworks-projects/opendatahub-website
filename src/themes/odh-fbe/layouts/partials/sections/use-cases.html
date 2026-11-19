@@ -36,7 +36,7 @@
     {{ partial "components/pagination.html" .labels }}
   </div>
 {{ else }}
-  <div class="odh-grid odh-grid--plain" style="{{ "--odh-cols:3;gap:2.5rem" | safeCSS }}">
+  <div class="odh-grid odh-grid--plain" style="{{ "--odh-cols:3" | safeCSS }}">
     {{ range $pages }}
       {{ partial "components/use-case-card.html" (dict "page" . "link_label" $link_label) }}
     {{ end }}

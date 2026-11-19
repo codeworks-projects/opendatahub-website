@@ -8,7 +8,7 @@ footer_divider: true
 sections:
   - partial: hero.html
     eyebrow: Community
-    title: "The people and organisations<br>behind Open Data Hub."
+    title: "The people and organisations <br>behind Open Data Hub."
     subtitle_width: narrow
     subtitle: "Data providers, data consumers, researchers and developers — building the future of territorial data together."
     buttons:

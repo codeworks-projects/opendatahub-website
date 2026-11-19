@@ -7,7 +7,7 @@ seo:
 sections:
   - partial: hero.html
     eyebrow: Get started
-    title: "Register to unlock the full Open<br>Data Hub."
+    title: "Register to unlock the full Open <br>Data Hub."
     subtitle_width: narrow
     subtitle: "By registering, you will be able to log in to all Open Data Hub tools, such as the Data Browser and the Analytics Tool."
 

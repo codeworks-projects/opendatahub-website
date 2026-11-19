@@ -6,7 +6,7 @@
 sections:
   - partial: hero.html
     eyebrow: About Open Data Hub
-    title: "The European<br>platform for<br>territorial data."
+    title: "The European <br>platform for <br>territorial data."
     subtitle: "Open source, community-driven, built on real data."
 
   - partial: media-text.html
@@ -24,7 +24,7 @@ sections:
     theme: dark
     media_position: right
     eyebrow: NOI Techpark
-    title: "Governance and operations,<br>by the same team."
+    title: "Governance and operations, <br>by the same team."
     description: "NOI Techpark plays a dual role in the project, balancing governance with operational support to keep the platform a reliable, high-quality international open source resource."
     cards:
       - eyebrow: Official maintainer

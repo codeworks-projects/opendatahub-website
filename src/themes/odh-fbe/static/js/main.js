@@ -20,6 +20,7 @@ ready(() => {
   setupCountdowns();
   setupCopyLinks();
   setupSubnavs();
+  setupFooterToggles();
 });
 
 /* ---------- Dates ---------- */
@@ -295,6 +296,21 @@ function setupSubnavs() {
     document.addEventListener("scroll", update, { passive: true });
     window.addEventListener("resize", update);
     update();
+  });
+}
+
+/* ---------- Footer columns ----------
+   On small screens each column title folds and unfolds its links; on large screens it stays a link. */
+
+function setupFooterToggles() {
+  const small = window.matchMedia("(max-width: 767.98px)");
+  document.querySelectorAll("[data-footer-toggle]").forEach((title) => {
+    title.addEventListener("click", (event) => {
+      if (!small.matches) return;
+      event.preventDefault();
+      const open = title.parentNode.classList.toggle("is-open");
+      title.setAttribute("aria-expanded", String(open));
+    });
   });
 }
 

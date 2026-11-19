@@ -9,7 +9,7 @@ footer_divider: true
 sections:
   - partial: hero.html
     eyebrow: Services · Data Sharing
-    title: "Data Sharing: share your<br>data online."
+    title: "Data Sharing: share your <br>data online."
     subtitle: "Data that stays inside one organisation creates no value beyond it. Share your datasets securely and in real time through our standardised data sharing API, and connect with a broader digital innovation ecosystem."
     tags: [Data provider]
 

@@ -224,3 +224,21 @@ a tag on its card.
 - **Next event** (`aside: next-event`, `community-hub.html`) — shows the first event that has
   not ended yet, labelled "Upcoming" or "Happening now". It is hidden when no event is active.
   The choice is made in the browser, so it is correct even between two deployments.
+
+## Small screens
+
+Below 768px the same sections follow the mobile mockups; nothing has to be set per page.
+The rules live in the "Small screens" block at the end of `odh.css`.
+
+- Gutters are 20px, body text is smaller, buttons take the full width.
+- Section headers stack: label, title, link. Line breaks (`<br>`) in titles are ignored, so
+  always write a space before `<br>` ("with <br>real"), otherwise the two words join.
+- Joined card grids, use case teasers and the community hub become lists separated by lines;
+  a card with an icon shows it on the left of its label and title.
+- `aside: next-event` in a hero is shown as a coloured strip under the hero.
+- `logos.html`: `mobile_limit` sets how many logos are shown and `mobile_more_label`
+  (printf pattern, escape a leading plus: `"\\+ %d more partners"`) links to `more_link`.
+- The menu (below 1200px) is a side panel: partner link, next event, then the menu entries;
+  entries with children unfold in place.
+- Footer: the link columns fold, the social links show the icons set in
+  `params.footer.social_media`, and `params.footer.legal` lists the links next to the copyright.

@@ -12,10 +12,12 @@
 >
   <a class="odh-use-case__image" href="{{ .page.RelPermalink }}" tabindex="-1">
     <img src="{{ $short.img_back }}" alt="{{ $short.img_back_alt }}" title="{{ $short.img_back_title }}" loading="lazy" />
-    {{ if not .compact }}{{ partial "components/tags.html" (dict "tags" (first 1 .page.Params.use_case_tags)) }}{{ end }}
   </a>
-  <div class="d-flex flex-column gap-3 flex-grow-1">
-    {{ with $short.subtitle }}<div><span class="odh-tag">{{ . }}</span></div>{{ end }}
+  <div class="odh-use-case__body">
+    <div class="odh-use-case__tags">
+      {{ if not .compact }}{{ range first 1 .page.Params.use_case_tags }}<span class="odh-tag odh-use-case__category">{{ . }}</span>{{ end }}{{ end }}
+      {{ with $short.subtitle }}<span class="odh-tag">{{ . }}</span>{{ end }}
+    </div>
     <h3 class="odh-title-sm fw-bold">{{ $short.title | markdownify }}</h3>
     {{ if not .compact }}<div class="flex-grow-1"><div class="odh-use-case__text">{{ $short.description | markdownify }}</div></div>{{ end }}
     <div class="odh-use-case__footer">

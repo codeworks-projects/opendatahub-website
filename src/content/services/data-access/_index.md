@@ -9,7 +9,7 @@ footer_divider: true
 sections:
   - partial: hero.html
     eyebrow: Services · Data Access
-    title: "Data Access: understand now<br>how to build on open data."
+    title: "Data Access: understand now <br>how to build on open data."
     subtitle: "Building on public data usually means chasing scattered sources and formats that change without notice. The Open Data Hub Data Access platform provides reliable, documented and real-time datasets through a stable, machine-readable channel."
     tags: [Data consumer]
 

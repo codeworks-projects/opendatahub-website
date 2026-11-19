@@ -23,7 +23,7 @@ sections:
     identifier: services
     header:
       eyebrow: Services
-      title: "Four ways to work with<br>real territorial data."
+      title: "Four ways to work with <br>real territorial data."
       link:
         btn_label: All services
         btn_link: /services
@@ -87,7 +87,7 @@ sections:
   - partial: use-cases.html
     header:
       eyebrow: Use cases
-      title: "What gets built<br>on Open Data Hub."
+      title: "What gets built <br>on Open Data Hub."
       link:
         btn_label: All use cases
         btn_link: /use-cases
@@ -98,7 +98,7 @@ sections:
     theme: dark
     header:
       eyebrow: Datasets & Web Components
-      title: "Raw data,<br>or ready-made."
+      title: "Raw data, <br>or ready-made."
       link:
         btn_label: Quickstart guide
         btn_link: /resources
@@ -124,7 +124,7 @@ sections:
   - partial: community-hub.html
     header:
       eyebrow: Community & Events
-      title: "The data community<br>lives here too."
+      title: "The data community <br>lives here too."
       link:
         btn_label: Join the community
         btn_link: /community
@@ -158,9 +158,12 @@ sections:
     divider: true
     header:
       eyebrow: Partners
-      title: "Built together with the institutions<br>that produce the data."
+      title: "Built together with the institutions <br>that produce the data."
       link:
         btn_label: All partners
         btn_link: /community
     source: providers
     limit: 12
+    more_link: /community
+    mobile_limit: 8
+    mobile_more_label: "\\+ %d more partners"

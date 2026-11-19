@@ -8,7 +8,7 @@ footer_divider: true
 sections:
   - partial: hero.html
     eyebrow: Web Components
-    title: "Pre-built widgets, enriched<br>with Open Data Hub data."
+    title: "Pre-built widgets, enriched <br>with Open Data Hub data."
     subtitle_width: narrow
     stack:
       - /img/placeholder.png

@@ -3,7 +3,10 @@
 
 	SPDX-License-Identifier: AGPL-3.0-or-later
 */}}
-{{/* Main navigation, built from the `main` and `secondary` menus of the site configuration. */}}
+{{/*
+  Main navigation, built from the `main` and `secondary` menus of the site configuration.
+  Below 1200px it becomes a side panel that also shows the partner link and the next event.
+*/}}
 {{ $current := .RelPermalink }}
 <nav class="navbar navbar-expand-xl fixed-top odh-nav">
   <div class="container align-items-stretch">
@@ -15,18 +18,21 @@
     </button>
     <div class="offcanvas offcanvas-end" tabindex="-1" id="main-menu">
       <div class="offcanvas-header">
+        <span class="odh-eyebrow">{{ site.Params.labels.explore }}</span>
         <button type="button" class="btn-close ms-auto" data-bs-dismiss="offcanvas" aria-label="{{ site.Params.labels.close }}"></button>
       </div>
       <div class="offcanvas-body align-items-stretch">
-        <ul class="navbar-nav flex-grow-1">
+        <ul class="navbar-nav odh-nav__main">
           {{ range site.Menus.main }}{{ partial "nav-item.html" (dict "item" . "current" $current) }}{{ end }}
         </ul>
         <ul class="navbar-nav">
           {{ range site.Menus.secondary }}{{ partial "nav-item.html" (dict "item" . "current" $current "end" true) }}{{ end }}
         </ul>
         <a class="odh-nav__partner" href="{{ site.Params.web_NOI }}" target="_blank" rel="noopener">
-          <img src="{{ site.Params.logo_NOI | relURL }}" alt="NOI Techpark" />
+          <img src="{{ site.Params.logo_NOI | relURL }}" alt="{{ site.Params.labels.partner }}" />
+          <span class="odh-nav__partner-name">{{ site.Params.labels.partner }}</span>
         </a>
+        <div class="odh-nav__event">{{ partial "components/next-event.html" (dict "variant" "band") }}</div>
       </div>
     </div>
   </div>

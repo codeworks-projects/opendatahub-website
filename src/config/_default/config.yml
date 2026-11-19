@@ -68,6 +68,8 @@ params:
   # Texts of the interface that do not belong to a single page.
   labels:
     menu: Open menu
+    explore: Explore
+    partner: NOI Techpark
     close: Close
     loading: Loading...
     previous: Previous
@@ -149,8 +151,14 @@ params:
           text: Facebook
           URL: https://www.facebook.com/opendatahub/
 
-    # add to copyright once exists: <a class="text-decoration-underline">Imprint</a>
-    copyright: '&copy; Open Data Hub&trade; | <a class="text-decoration-underline" href="https://noi.bz.it/en/privacy-cookie-policy" target="_blank">Privacy</a> | <a class="text-decoration-underline" onclick="javascript:window.cc.showSettings()">Cookies</a>'
+    # add an Imprint entry to `legal` once the page exists
+    copyright: "&copy; Open Data Hub&trade;"
+    legal:
+      - text: Privacy
+        URL: https://noi.bz.it/en/privacy-cookie-policy
+        target_blank: true
+      - text: Cookies
+        on_click: "window.cc.showSettings()"
 
 taxonomies:
   use_case_tag: use_case_tags

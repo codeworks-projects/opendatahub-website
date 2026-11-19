@@ -9,7 +9,7 @@ footer_divider: true
 sections:
   - partial: hero.html
     eyebrow: Services · Data Visualization
-    title: "Data Visualization: understand the<br>potential of data."
+    title: "Data Visualization: understand the <br>potential of data."
     subtitle: "An idea about data is hard to judge until you can see it. We help companies test, visualise and explore data to bring their ideas to life — supporting the creation of prototypes, dashboards and digital products."
     tags: [Data provider, App developer]
 

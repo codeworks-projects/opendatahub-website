@@ -3,7 +3,7 @@
 
 	SPDX-License-Identifier: AGPL-3.0-or-later
 */}}
-{{/* Site footer, built from `params.footer` of the site configuration. */}}
+{{/* Site footer, built from `params.footer` of the site configuration. On small screens the link columns fold and the social links show their icons. */}}
 {{ $footer := site.Params.footer }}
 <footer class="odh-footer{{ if .Params.footer_divider }} odh-footer--divider{{ end }}">
   <div class="container odh-footer__main">
@@ -17,7 +17,7 @@
     </div>
     {{ range $footer.columns }}
     <div class="odh-footer__links">
-      <a class="odh-footer__title" {{ with .title_URL }}href="{{ . }}"{{ end }}>{{ .title }}</a>
+      <a class="odh-footer__title" {{ with .title_URL }}href="{{ . }}"{{ end }} data-footer-toggle>{{ .title }}</a>
       {{ range .rows }}
         <a href="{{ .URL }}" {{ if .target_blank }}target="_blank" rel="noopener"{{ end }}>{{ .text }}</a>
       {{ end }}
@@ -26,10 +26,15 @@
   </div>
   <div class="odh-footer__bar">
     <div class="container">
-      <span>{{ $footer.copyright | safeHTML }}</span>
+      <div class="odh-footer__legal">
+        <span>{{ $footer.copyright | safeHTML }}</span>
+        {{ range $footer.legal }}
+          <a class="text-decoration-underline" {{ with .URL }}href="{{ . }}"{{ end }} {{ if .target_blank }}target="_blank" rel="noopener"{{ end }} {{ with .on_click }}onclick="{{ . | safeJS }}"{{ end }}>{{ .text }}</a>
+        {{ end }}
+      </div>
       <div class="odh-footer__social">
         {{ range $footer.social_media.rows }}
-          <a href="{{ .URL }}" target="_blank" rel="noopener">{{ .text }}</a>
+          <a href="{{ .URL }}" target="_blank" rel="noopener" aria-label="{{ .text }}"><img src="{{ .icon }}" alt="" /><span>{{ .text }}</span></a>
         {{ end }}
       </div>
     </div>

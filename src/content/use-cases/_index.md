@@ -7,7 +7,7 @@ seo:
 sections:
   - partial: hero.html
     eyebrow: Use cases
-    title: "Real solutions,<br>built on Open Data."
+    title: "Real solutions, <br>built on Open Data."
     subtitle: "Explore real-world examples of how innovative digital services have been developed using data from Open Data Hub. From improving urban mobility to enhancing the tourism experience — concrete solutions that demonstrate the value of data in creating smarter, more connected digital ecosystems."
 
   - partial: use-cases.html
@@ -21,7 +21,7 @@ sections:
 
   - partial: cta.html
     theme: dark
-    title: "Share your use case.<br>Built something with Open Data Hub?"
+    title: "Share your use case. <br>Built something with Open Data Hub?"
     buttons:
       - btn_label: Contact us
         btn_link: "mailto:help@opendatahub.com?subject=[Use Cases]"

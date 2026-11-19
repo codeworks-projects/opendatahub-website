@@ -8,7 +8,7 @@ footer_divider: true
 sections:
   - partial: hero.html
     eyebrow: Datasets
-    title: "Real data.<br>Ready to use."
+    title: "Real data. <br>Ready to use."
     subtitle_width: narrow
     stack_source: datasets
     stack_titles: ["Parking real-time availability", "South Tyrol POIs", "Air quality stations"]
@@ -115,7 +115,7 @@ sections:
   - partial: media-text.html
     spacing: flush
     eyebrow: How to access data
-    title: "From discovery to integration<br>in minutes."
+    title: "From discovery to integration <br>in minutes."
     description: "Browse the catalogue in the Data Browser, inspect the fields of a dataset and copy the ready-made API call. Open data needs no key: point your client at the endpoint and start reading. The docs cover filters, pagination, time ranges and the MQTT stream."
     buttons:
       - btn_label: Open Data Browser
